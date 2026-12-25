@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#250b18"><title>For Mansi ♡</title>
+<style>
+:root{--wine:#2a0b19;--gold:#e8c98b;--cream:#fff3e8}
+*{box-sizing:border-box}body{margin:0;min-height:100vh;color:var(--cream);font-family:Georgia,serif;background:radial-gradient(ellipse at 50% 0%,#713047 0,#351322 45%,#160710 100%);overflow-x:hidden}
+.snow{position:fixed;inset:0;pointer-events:none;overflow:hidden}.snow i{position:absolute;top:-20px;color:#fff9;font-style:normal;animation:fall linear infinite}@keyframes fall{to{transform:translateY(110vh) rotate(360deg)}}
+main{min-height:100vh;display:grid;place-items:center;padding:34px 16px}.card{width:min(100%,520px);text-align:center;padding:34px 25px 30px;border:1px solid #e8c98b88;border-radius:28px;background:linear-gradient(145deg,#ffffff13,#ffffff05);box-shadow:0 25px 90px #0008,inset 0 0 35px #f3c5ce0b;backdrop-filter:blur(8px)}
+.eyebrow{letter-spacing:4px;text-transform:uppercase;color:var(--gold);font:11px Arial,sans-serif}.divider{width:75px;height:1px;background:var(--gold);margin:19px auto}h1{font-size:clamp(38px,9vw,58px);font-weight:normal;margin:13px 0 5px;color:#ffe6e8;text-shadow:0 4px 24px #f2a4b355}.sub{color:#f0cbd1;font-style:italic;font-size:17px}.ornament{font-size:28px;margin:18px}
+.gift{margin:26px auto 18px;width:148px;height:130px;position:relative;cursor:pointer;transition:transform .35s;filter:drop-shadow(0 14px 15px #0006)}.gift:hover{transform:translateY(-6px) scale(1.04)}.box{position:absolute;bottom:0;left:8px;width:132px;height:91px;border-radius:7px;background:linear-gradient(110deg,#9d304b,#d85c73 50%,#8c203e);border:1px solid #f5b9bd}.lid{position:absolute;top:25px;left:0;width:148px;height:28px;border-radius:6px;background:linear-gradient(110deg,#bd4962,#f08b9b,#a72f4d);border:1px solid #f6c4bb;transition:transform .7s;transform-origin:left bottom}.ribbon{position:absolute;left:65px;bottom:0;width:18px;height:91px;background:linear-gradient(90deg,#e9c98a,#fff0c5,#c79a50)}.lid:after{content:"";position:absolute;left:65px;top:-23px;width:18px;height:24px;border:6px solid #e9c98a;border-radius:100% 100% 0 100%;transform:rotate(15deg)}.gift.open .lid{transform:translate(-18px,-40px) rotate(-22deg)}
+.tap{font:12px Arial,sans-serif;letter-spacing:2px;color:#f3cbd2}.letter{display:none;text-align:left;margin:25px 0 0;padding:23px 21px;border-radius:17px;border:1px solid #e8c98b88;background:linear-gradient(145deg,#fff4e9,#f7dfe0);color:#512333;box-shadow:0 12px 30px #0003;animation:reveal .8s ease}@keyframes reveal{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}.letter h2{text-align:center;font-weight:normal;font-size:26px;margin:0 0 18px;color:#8f304d}.letter p{font-size:16px;line-height:1.75;margin:0 0 13px}.sign{text-align:right;font-style:italic;color:#9b4059;margin-top:18px!important}
+.btn{margin-top:22px;border:1px solid var(--gold);border-radius:30px;padding:12px 23px;color:#ffe8e8;background:#ffffff0c;font:12px Arial,sans-serif;letter-spacing:1.5px;cursor:pointer}.btn:hover{background:#ffffff20}.footer{margin-top:25px;color:#e7bdc6;font-size:12px;letter-spacing:1px}#extra{display:none;color:#ffe0e5;font-style:italic;margin:18px 0 0;line-height:1.6}
+</style></head>
+<body><div class="snow" id="snow"></div><main><section class="card">
+<div class="eyebrow">A little Christmas surprise</div><div class="ornament">✦ ❄ ✦</div><h1>For Mansi</h1><div class="sub">A little gift, with lots of love</div><div class="divider"></div>
+<p style="color:#f4d9dc;line-height:1.7">Some gifts come in boxes…<br>and some come straight from the heart.</p>
+<div class="gift" id="gift" role="button" tabindex="0" aria-label="Open your gift"><div class="box"></div><div class="ribbon"></div><div class="lid"></div></div>
+<div class="tap" id="tap">TAP THE GIFT TO OPEN</div>
+<article class="letter" id="letter"><h2>Merry Christmas, Mansi ♡</h2>
+<p>Hey meri pyaari Mansi,</p>
+<p>Is Christmas par main tumhe koi mehenga gift nahi, balki ek chhoti si yaad dena chahta hoon — ki tum mere liye kitni special ho.</p>
+<p>Tumhari smile mere din ko aur khoobsurat bana deti hai. Dua hai tumhari zindagi mein hamesha khushiyan, sukoon aur dher saari muskurahatein rahein.</p>
+<p>Har chhoti-badi khushi tumhe mile, tumhare saare dreams poore hon. Aur aaj ka din tumhare liye utna hi beautiful ho jitni tumhari presence.</p>
+<p class="sign">With lots of love,<br>Yours ♡</p></article>
+<button class="btn" id="surprise" style="display:none">ONE MORE LITTLE SURPRISE</button>
+<div id="extra">You are someone worth celebrating — today, tomorrow, and every ordinary day in between. <span style="color:#f3a0b2">♥</span></div>
+<div class="footer">MADE JUST FOR YOU · 25 DECEMBER 🎄</div>
+</section></main>
+<script>
+const snow=document.getElementById('snow');for(let i=0;i<38;i++){let s=document.createElement('i');s.textContent='❄';s.style.left=Math.random()*100+'%';s.style.opacity=.25+Math.random()*.6;s.style.fontSize=(8+Math.random()*13)+'px';s.style.animationDuration=(8+Math.random()*13)+'s';s.style.animationDelay=(-Math.random()*18)+'s';snow.appendChild(s)}
+const gift=document.getElementById('gift'),letter=document.getElementById('letter'),tap=document.getElementById('tap'),btn=document.getElementById('surprise');
+function openGift(){gift.classList.add('open');letter.style.display='block';tap.textContent='A LITTLE NOTE, JUST FOR YOU ♡';btn.style.display='inline-block'}
+gift.addEventListener('click',openGift);gift.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openGift()}});
+btn.addEventListener('click',()=>{document.getElementById('extra').style.display='block';btn.textContent='A HEART FOR YOU ♥';btn.disabled=true});
+</script></body></html>
